@@ -1,0 +1,15 @@
+{
+  "name": "outfy-app",
+  "version": "1.0.0",
+  "description": "OUTFY: Seu Assistente de Estilo",
+  "private": true,
+  "scripts": {
+    "build": "echo \"Build step placeholder for Capacitor. Ensure webDir in capacitor.config is set correctly (e.g., to '.').\""
+  },
+  "dependencies": {
+    "@google/genai": "latest",
+    "lucide-react": "latest",
+    "react": "latest",
+    "react-dom": "latest"
+  }
+}

@@ -1,0 +1,8 @@
+{
+  "name": "OUTFY: Seu Assistente de Estilo",
+  "description": "Um assistente de moda com IA para analisar looks, descobrir sua paleta de cores, organizar seu guarda-roupa digital e muito mais.",
+  "requestFramePermissions": [
+    "camera",
+    "geolocation"
+  ]
+}
